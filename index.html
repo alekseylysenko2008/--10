@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор SVG-графіки</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 20px;
+        }
+
+        #svgContainer {
+            margin: 20px auto;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        .animatedBox {
+            width: 100px;
+            height: 100px;
+            background: red;
+            position: relative;
+            margin: 30px auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Генератор SVG-графіки з допомогою класів</h1>
+
+    <div id="svgContainer"></div>
+
+    <h2>Анімація</h2>
+
+    <div id="box" class="animatedBox"></div>
+
+    <button onclick="startAnimation()">Старт</button>
+    <button onclick="stopAnimation()">Стоп</button>
+    <button onclick="changeColor()">Змінити колір</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
